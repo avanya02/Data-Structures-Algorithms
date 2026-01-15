@@ -1,0 +1,11 @@
+def sel(arr):
+    for i in range(len(arr)):
+        min_index = i
+        for j in range(i+1, len(arr)):
+            if arr[j] < arr[i]:
+                min_index = j
+
+        arr[i], arr[min_index] = arr[min_index], arr[i]
+    return arr 
+ar = [2,5,1,4,3]
+print(sel(ar))
