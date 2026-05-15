@@ -11,3 +11,36 @@ def target_sum(arr, target):
 
 a =[2,5,5,11]
 print(target_sum(a, 13))
+
+#by using hashmap
+
+def hashmap(arr, target):
+    seen = {}
+    for i, num in enumerate(arr):
+        need = target - num 
+        if need in seen:
+            return seen[need], i   
+        seen[num] = i   
+    return None
+
+b = [2,7,11,15]
+print(hashmap(b, 9))
+
+#two pointer approach
+
+def pointer(arr, target):
+    arr.sort()
+    l = 0
+    r = len(arr)-1
+    while l < r:
+        sum = arr[l] + arr[r]
+        if sum == target:
+            return l,r
+        elif sum > target:
+            r -= 1
+        elif sum < target:
+            l+=1
+    return None
+
+z =  [2,7,11,15]
+print(pointer(z, 9))
