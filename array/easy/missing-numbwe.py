@@ -1,4 +1,4 @@
-#brute force
+#Find the missing number in an array of size n-1 containing numbers from 1 to n
 def missing(arr, n):
     for i in range(1,n+1):
         flag = 0
@@ -11,4 +11,5 @@ def missing(arr, n):
 
 a = [1,2,3,4]
 print(missing(a, 5))  
+        
         
