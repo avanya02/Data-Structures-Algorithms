@@ -15,6 +15,6 @@ def subarray(arr, k):
                 max_length = max(max_length, current_length)
     return max_length
 
-a = [2,3,-2,2,1]
-print(subarray(a, 5))
+a = [2,3,-2,2,10]
+print(subarray(a, 12))
 

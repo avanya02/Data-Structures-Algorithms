@@ -6,7 +6,7 @@ def largest(arr):
             lar = arr[i]
     return lar 
 
-ar = [4,2,3,1]
+ar = [4,2,3,1,5,6]
 print(largest(ar))
 
 
@@ -25,3 +25,17 @@ def sec_largest(arr):
 a = [3,2,1,5]
 print(sec_largest(a))
         
+
+def sec_lar(arr):
+    lar = sec = 0
+    for i in arr:
+        if i > lar:
+            sec = lar
+            lar = i
+
+        elif lar>i>sec:
+            sec = i
+    return sec
+
+
+

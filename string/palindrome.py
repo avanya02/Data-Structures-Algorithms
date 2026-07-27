@@ -9,7 +9,7 @@ def pal(str):
     return True
     
 a = 'abba'
-print(pal(a)) 
+print(pal(a))   
 
 ##2
 def pally(string):

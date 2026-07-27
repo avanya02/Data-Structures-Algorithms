@@ -5,5 +5,9 @@ def check(arr):
             return False
     return True
 
-a = [3,4,2,1]
+a = [3,4,2,1,5]
 print(check(a))
+print(len(a))
+
+
+
