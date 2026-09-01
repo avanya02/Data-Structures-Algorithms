@@ -11,7 +11,7 @@ def target_sum(arr, target):
 
 a =[2,5,5,11]
 print(target_sum(a, 13))
-
+ 
 #by using hashmap
 
 def hashmap(arr, target):

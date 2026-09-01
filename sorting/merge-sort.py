@@ -22,5 +22,7 @@ def merge(left, right):
     result.extend(right[j:])
     return result
 
-ar = [5,2,6,3,4]
+ar = [5,7,8,8,9]
 print(merge_sort(ar))
+b = [3,5,6,9]
+print(merge(ar,b))
