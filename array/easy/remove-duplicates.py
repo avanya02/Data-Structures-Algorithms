@@ -30,3 +30,24 @@ def dupp(arr):
 
 a = [2,3,1,2,3]
 print(dupp(a))
+
+
+
+
+
+
+
+
+
+def find_dup(arr):
+    res = [] 
+    for i in range(len(arr)-1):
+        for j in range(i+1, len(arr)):
+            if arr[j] == arr[i]:
+                res.append(arr[i])
+                break
+    return(res) 
+
+ls = [1,2,1,3,4,3]
+print(find_dup(ls))
+
